@@ -22,7 +22,7 @@
 * Work on designing page
 * Use API Routes to connect to backend for all pages that apply
 
-##Roles:
+## Roles:
 * Ammar: Google Authorization
 * Aadil: Profile Edit page and API Route to Backend
 * Nazeer: Customers and Inventory Page
