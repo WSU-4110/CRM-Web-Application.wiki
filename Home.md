@@ -9,7 +9,7 @@ Links will be updated to our project soon.
 
 [Sprint retrospective minutes](https://github.com/WSU-4110/sample-template/wiki/Sprint-retrospective)
 
-[Other meeting minutes](https://github.com/WSU-4110/sample-template/wiki/Other-meetings)
+[Other meeting minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Other-meetings)
 
 ## Team Members:
 * Aadil Ibraheem - hl0621@wayne.edu
