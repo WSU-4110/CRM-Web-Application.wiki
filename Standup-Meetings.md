@@ -56,3 +56,19 @@ Make sure that the presentation looks good to all members, and rehearse the slid
 
 ### Issues:
 Main issues were figuring out what to put for responsibilities. Made sure that responsibilities handed out were not concrete roles as the application would require all members to work in different parts of the application.
+
+
+# Meeting 5: September 24th, 2024
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+All team members convened on what they had been working on for the week. All members showcased what they had worked on regarding the project. All members had started writing code onto the base while Aadil continued learning Javascript, HTML, CSS, and React.
+
+### Plan:
+Made sure to continue working on current features and confirmed meeting the coming Friday.
+
+### Issues:
+There were no issues in this meeting.
+
+
