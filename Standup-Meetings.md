@@ -37,7 +37,7 @@ Main issues were figuring out what to put for responsibilities. Made sure that r
 All team members collaborated to define and prioritize the functional requirements for Assignment 2. The group discussed each requirement, its importance to the project, and how it would contribute to the application's goals. Decided on a preliminary prioritization to guide the project's direction and future planning.
 
 ### Plan:
-Finalize the list of prioritized functional requirements and ensure that each team member understands their role in addressing these requirements. Begin initial work on implementing these requirements, with the aim of completing key elements by the next assignment deadline.
+Finalize the list of prioritized functional requirements and ensure that each team member understands their role in addressing these requirements. Begin initial work on implementing these requirements, with Ammar planning to work on an outline in collaboration with all other members. Aadil planned to find a website and create a use-case diagram poster.
 
 ### Issues:
 The main issue was aligning on responsibilities for each requirement, as some areas would require all team members to collaborate across different aspects of the application. The team ensured flexibility in roles to allow everyone to contribute to various parts as needed.
@@ -70,5 +70,21 @@ Made sure to continue working on current features and confirmed meeting the comi
 
 ### Issues:
 There were no issues in this meeting.
+
+
+
+# Meeting 7: October 1st, 2024
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team, including Taaseen, Aadil, Nazeer, and Ammar, reviewed all their individual contributions and progress during the meeting. They conducted a mock demo to simulate the actual presentation, ensuring everyone was comfortable with their respective parts. Nazeer and Aadil then also confirmed that any pending updates or changes were committed to the main branch to have the most up-to-date version of the project ready for the presentation
+
+### Plan:
+Planned for possible questions that could be asked in the presentation. Also confirmed the meeting for the coming Friday and to start fixing the project based on feedback from instructor as soon as possible.
+
+### Issues:
+There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this meeting.
+
 
 
