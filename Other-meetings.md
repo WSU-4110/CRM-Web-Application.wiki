@@ -30,6 +30,20 @@
 
 
 # Sprint 2 review preparation
+## Group Goals:
+* Finish the Calendar page with all its functionality.
+* Complete the Events Planning page to help with scheduling and organization.
+* Set up Google Authorization login for secure user access.
+* Work on the Edit Profile page to allow users to update their personal information.
+* Focus on improving the overall design of the application to make it more user-friendly and visually appealing.
+* Use API routes to connect the frontend to the backend for pages that need it.
+
+## Individual Planned Contributions:
+* Ammar: Work on adding Google Authorization login to make user access secure and easy.
+* Aadil: Focus on building the Edit Profile page and setting up API routes to connect the frontend and backend.
+* Nazeer: Take on the Customers and Inventory pages to ensure they’re functional and well-integrated.
+* Taaseen: Handle the Calendar and Expenses pages, making sure they work smoothly and fit well with the rest of the app.
+
 # Sprint 3 review preparation
 # Assignment 3 discussion: September 20th, 2024
 
