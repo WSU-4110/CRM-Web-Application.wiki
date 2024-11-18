@@ -72,6 +72,20 @@ Made sure to continue working on current features and confirmed meeting the comi
 There were no issues in this meeting.
 
 
+# Meeting 6: September 27th, 2024
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The group reviewed and finalized the slides for Presentation 1. Each member discussed their progress and what they would contribute to the application. Specific assignments were clarified: Ammar continued working on Google Authentication, Nazeer focused on the Customers and Dashboard pages, Taaseen worked on creating all the pages and the navigation sidebar, and Aadil focused on learning frontend development and preparing the Analytics page to showcase during the presentation.
+
+### Plan:
+Rehearse the presentation together to ensure smooth delivery and make final edits if necessary. Each member will focus on completing their assigned tasks over the weekend, making sure to be ready for Tuesday and only have to worry about last minute changes.
+
+### Issues:
+The primary challenge was figuring out the proper order to present. This was to ensure the meeting was the most cohesive and also make sure that all members were able to properly showcase their additions to project.
+
+
 
 # Meeting 7: October 1st, 2024
 
