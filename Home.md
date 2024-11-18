@@ -5,7 +5,7 @@ Links will be updated to our project soon.
 
 [Standup meeting minutes](https://github.com/WSU-4110/sample-template/wiki/Daily-standup-meeting)
 
-[Sprint planning minutes](https://github.com/WSU-4110/sample-template/wiki/Sprint-planning-meetings)
+[Sprint planning minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Sprint-Planning)
 
 [Sprint retrospective minutes](https://github.com/WSU-4110/sample-template/wiki/Sprint-retrospective)
 
