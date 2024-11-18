@@ -11,18 +11,18 @@
 # Sprint 1 review preparation
 
 ## Group Goals:
-Develop and implement the sidebar for the application.
-Ensure the application is fully deployed and functional.
-Create a login page for user authentication.
-Design and set up a landing page as the application's entry point.
-Establish and organize all the webpages linked via the sidebar.
-Complete the Analytics page for presenting data insights.
+* Develop and implement the sidebar for the application.
+* Ensure the application is fully deployed and functional.
+* Create a login page for user authentication.
+* Design and set up a landing page as the application's entry point.
+* Establish and organize all the webpages linked via the sidebar.
+* Complete the Analytics page for presenting data insights.
 
 ## Individual Planned Contributions:
-Ammar: Focus on creating the login page, ensuring seamless user authentication functionality.
-Aadil: Continue learning frontend development and begin working on the Analytics page to showcase during the presentation.
-Nazeer: Take charge of deploying the application and assist in the creation of essential webpages.
-Taaseen: Design and implement the sidebar, while also setting up and linking all necessary pages.
+* Ammar: Focus on creating the login page, ensuring seamless user authentication functionality.
+* Aadil: Continue learning frontend development and begin working on the Analytics page to showcase during the presentation.
+* Nazeer: Take charge of deploying the application and assist in the creation of essential webpages.
+* Taaseen: Design and implement the sidebar, while also setting up and linking all necessary pages.
 
 
 
