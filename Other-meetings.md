@@ -18,7 +18,7 @@ Design and set up a landing page as the application's entry point.
 Establish and organize all the webpages linked via the sidebar.
 Complete the Analytics page for presenting data insights.
 
-### Individual Planned Contributions:
+## Individual Planned Contributions:
 Ammar: Focus on creating the login page, ensuring seamless user authentication functionality.
 Aadil: Continue learning frontend development and begin working on the Analytics page to showcase during the presentation.
 Nazeer: Take charge of deploying the application and assist in the creation of essential webpages.
