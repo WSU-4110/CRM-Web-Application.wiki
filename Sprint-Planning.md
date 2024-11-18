@@ -6,10 +6,11 @@
 * Login page
 * Landing page
 * Setup of all webpages on sidebar
+* Analytics page
 
 ## Roles:
 * Ammar: Login page
-* Aadil: Continue learning frontend
+* Aadil: Continue learning frontend languages and begin working on Analytics page
 * Nazeer: Application deployment and pages
 * Taaseen: Sidebar and pages
 
