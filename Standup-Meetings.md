@@ -37,7 +37,7 @@ Main issues were figuring out what to put for responsibilities. Made sure that r
 All team members collaborated to define and prioritize the functional requirements for Assignment 2. The group discussed each requirement, its importance to the project, and how it would contribute to the application's goals. Decided on a preliminary prioritization to guide the project's direction and future planning.
 
 ### Plan:
-Finalize the list of prioritized functional requirements and ensure that each team member understands their role in addressing these requirements. Begin initial work on implementing these requirements, with Ammar planning to work on an outline in collaboration with all other members. Aadil planned to find a website and create a use-case diagram poster.
+Finalize the list of prioritized functional requirements and ensure that each team member understands their role in addressing these requirements. 
 
 ### Issues:
 The main issue was aligning on responsibilities for each requirement, as some areas would require all team members to collaborate across different aspects of the application. The team ensured flexibility in roles to allow everyone to contribute to various parts as needed.
