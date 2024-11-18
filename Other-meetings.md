@@ -29,7 +29,7 @@
 
 
 
-# Sprint 2 review preparation
+# Sprint 2 review preparation: September 24th 2024
 ## Group Goals:
 * Finish the Calendar page with all its functionality.
 * Complete the Events Planning page to help with scheduling and organization.
