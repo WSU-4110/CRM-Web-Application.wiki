@@ -8,7 +8,7 @@
 * Assigned Nazeer to handle entering the requirements and submitting the group document on Canvas.
 
 
-# Sprint 1 review preparation
+# Sprint 1 review preparation: September 13th, 2024
 
 ## Group Goals:
 * Develop and implement the sidebar for the application.
