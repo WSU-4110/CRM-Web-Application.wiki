@@ -7,7 +7,7 @@ Links will be updated to our project soon.
 
 [Sprint planning minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Sprint-Planning)
 
-[Sprint retrospective minutes](https://github.com/WSU-4110/sample-template/wiki/Sprint-retrospective)
+[Sprint retrospective minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Sprint-Retrospective)
 
 [Other meeting minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Other-meetings)
 
