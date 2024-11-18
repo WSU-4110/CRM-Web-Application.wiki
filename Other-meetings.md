@@ -31,5 +31,14 @@
 
 # Sprint 2 review preparation
 # Sprint 3 review preparation
-# Assignment 3 discussion
+# Assignment 3 discussion: September 20th, 2024
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+* The team worked together to finalize the use-case diagram for Assignment 3.
+* Nazeer worked on identifying and writing down the stakeholders involved in the web-application.
+* Ammar and Aadil worked on brainstorming and documenting the different use cases for the application such as customer data, and expense tracking.
+* Taaseen worked on outlining the inclusion, generalization, and extension relationships between the use cases.
+* Aadil worked on creating the use-case diagram through a poster website based on the team's outline for the use-case.
+
 # Assignment 6 discussion
