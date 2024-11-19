@@ -13,3 +13,6 @@ Links will be updated to our project soon.
 
 ## Team Members:
 * Aadil Ibraheem - hl0621@wayne.edu
+* Ammar Ahmed - hl5101@wayne.edu
+* Nazeer Abuchaar - hd0648@wayne.edu
+* Taaseen Khan - hl7392@wayne.edu
