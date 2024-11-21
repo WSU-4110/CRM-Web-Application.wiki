@@ -1,6 +1,6 @@
 # Welcome to the CRM-Web-Application wiki!
  
-Links will be updated to our project soon.
+Here are the links to our sections.
 
 
 [Standup meeting minutes](https://github.com/WSU-4110/CRM-Web-Application/wiki/Standup-Meetings)
