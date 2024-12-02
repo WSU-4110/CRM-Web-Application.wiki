@@ -29,5 +29,18 @@
 * Nazeer: Customers and Inventory Page
 * Taaseen: Calendar and Expenses Page
 
+# Sprint 3
+## Goals:
+* Complete email integration
+* Complete profits per item page
+* Complete dashboard setup
+* Set up cloud storage and payment 
+* Set up an AI chatbot page 
+* Make minor tweaks for issues in previous pages if any
 
+## Roles:
+* Ammar: AI chatbot
+* Aadil: Profits per Item page
+* Taaseen: Email integration
+* Nazeer: Payment setup and cloud storage
 
