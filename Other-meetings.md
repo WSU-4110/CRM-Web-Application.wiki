@@ -25,10 +25,6 @@
 * Taaseen: Design and implement the sidebar, while also setting up and linking all necessary pages.
 
 
-
-
-
-
 # Sprint 2 review preparation: September 24th 2024
 ## Group Goals:
 * Finish the Calendar page with all its functionality.
@@ -44,8 +40,7 @@
 * Nazeer: Take on the Customers and Inventory pages to ensure they’re functional and well-integrated.
 * Taaseen: Handle the Calendar and Expenses pages, making sure they work smoothly and fit well with the rest of the app.
 
-# Sprint 3 review preparation
-# Assignment 3 discussion: September 20th, 2024
+# Assignment 3 discussion: September 28th, 2024
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -55,4 +50,27 @@
 * Taaseen worked on outlining the inclusion, generalization, and extension relationships between the use cases.
 * Aadil worked on creating the use-case diagram through a poster website based on the team's outline for the use-case.
 
-# Assignment 6 discussion
+
+# Sprint 3 review preparation: November 2nd 2024
+## Group Goals:
+*Finish up the remaining features in the products and knock off the issues.
+*Integrating emailing feature which will allow business owners to communicate with customers.
+*Setup an AI chatbot that the business owner can use to ask specific questions
+*Have a profits page that can calculate how much profit per item/service and show the business owner its best products
+*Set up cloud storage for photos and ability to upload images in relation to the inventory page
+*Polish the website for minor mishaps and tweaks for the final presentation
+
+## Individual Planned Contributions:
+* Ammar: Work on adding the AI chatbot that the business owner can interact with.
+* Aadil: Creating the profits page and ensure that the profits are listed in descending order.
+* Nazeer: Work on creating cloud storage as well as editing functionality 
+* Taaseen: Focus on the emailing integration feature
+
+
+# Assignment 6 discussion: November 30th, 2024
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+* All team members gave their results in relation to assignment 5 which is a connected assignment
+* All team members with issues regarding their unit tests asked others for help and eventually all unit tests were completed for each member.
+..to be continuted
