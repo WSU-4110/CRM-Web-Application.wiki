@@ -5,12 +5,12 @@
 * Application deployed
 * Login page
 * Landing page
-* Setup of all webpages on sidebar
+* Setup of all webpages on the sidebar
 * Analytics page
 
 ## Roles:
 * Ammar: Login page
-* Aadil: Continue learning frontend languages and begin working on Analytics page
+* Aadil: Continue learning frontend languages and work on Analytics page
 * Nazeer: Application deployment and pages
 * Taaseen: Sidebar and pages
 
@@ -33,14 +33,15 @@
 ## Goals:
 * Complete email integration
 * Complete profits per item page
-* Complete dashboard setup
+* Complete dashboard/analytics setup 
 * Set up cloud storage and payment 
 * Set up an AI chatbot page 
+* Update profile page to change relevant information
 * Make minor tweaks for issues in previous pages if any
 
 ## Roles:
-* Ammar: AI chatbot
-* Aadil: Profits per Item page
+* Ammar: AI chatbot and Landing Page Edit
+* Aadil: Profits per Item/ Dashboard / Profile Page
 * Taaseen: Email integration
-* Nazeer: Payment setup and cloud storage
+* Nazeer: Payment setup and cloud storage + Dashboard routing
 
