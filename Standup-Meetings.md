@@ -236,13 +236,117 @@ There were no issues in this meeting.
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
 ### Did:
-The team met over Zoom to discuss responsibilities going into Sprint 3. Nazeer would work on adding edit functionality to different pages along with setting up cloud storage for photos. He is also planning on adding a stripe checkout functionality. Ammar's responsibility will be to create an AI chatbot page and Taaseen will work on adding email integration directly from the website. Aadil will be focusing on creating a profits page and routing all pages to the dashboard for the user to see all basic information on one page.
+The team met to look over each other's progress and how it was going. Taaseen and Ammar were both researching to understand how an implementation of their unique features would look like. Aadil had created the initial front-end of the application and was working on creating the logic to properly display the profits. Nazeer was almost complete with adding the editing functionality to multiple pages.
 
 ### Plan:
-Work on the features and ask team members for help when necessary, especially regarding the chatbot and email integration features. Also planned to meet next Friday as there is a day off next Tuesday for election day.
+Work on the features and even if they were not complete, have something substantial to show on Tuesday SCRUM meeting to indicate good progress.
 
 ### Issues:
 There were no issues in this meeting.
+
+
+# Meeting 17: November 12th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team convened over what progress they had made and what they were planning to show in the Scrum meeting. Aadil had the base layout of the profits page and had completed an initial POST route. Ammar had fully set up a chatbot prototype that had small errors. Nazeer completed the editing functionality of pages and fully set up the cloud for storage. Taaseen had made significant progress on his research to integrate the emailing feature and had decided to utilize Twilio to send emails.
+
+### Plan:
+Meet 
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 18: November 15th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met and discussed what they had been working on. Aadil was working on creating an editing feature for his profits page. Nazeer was working on his stripe checkout functionality. Ammar was working on issues with the AI chatbot page and Taaseen was nearly finished with working on the email notification for customers feature.
+
+### Plan:
+Continue to work on respective and be ready to do the 3rd sprint presentation.
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 19: November 19th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met and discussed what they had finished. Aadil had completed the profits page by finishing his editing functionality. Ammar had completed his chatbot to present and Nazeer had completed adding the stripe checkout session function. Taaseen had a working email integration ready for presentation.
+
+### Plan:
+Based off of the presentation for Sprint 3, build off to finish minor tweaks across the entire application for the final presentation.
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 20: November 22nd, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met and discussed what to work on the next coming days. Aadil would work on making some slight edits to the profile page as well as the dashboard. He also wanted to add a delete function to the profits page. Nazeer would be helping members with whatever difficulties they had. Ammar would work on landing page as well as slight edits to chatbot. Taaseen would update and finalize email integration.
+
+### Plan:
+Continue to work on respective items and be ready for scrum next Tuesday.
+
+### Issues:
+There were no issues in this meeting.
+
+
+
+# Meeting 21: November 26th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+Team members discussed on what was completed. Taaseen had completed the email integration feature. Ammar made some changes to chatbot for better user experience on mobile devices. Nazeer had completed his tasks. Aadil had worked on the dashboard and some edits to profile page ready to show for the scrum.
+
+### Plan:
+Reconvene coming Saturday to meet and discuss Assignment 6.
+
+### Issues:
+There were no issues in this meeting.
+
+
+
+# Meeting 22: November 30th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+All members discussed assignment 5 + 6. The group decided Jest would be the best unit-testing tool for these assignments. Nazeer was in charge of properly configuring Jest and committing it to the repository so all other members could pull it. Also looked over progress for all members on the actual project. Aadil had completed the profits page, and nearly finished with both dashboard and profile update. Taaseen had a fully completed email integration. Ammar just had some UI changes to make for the chatbot. 
+
+### Plan:
+Everyone complete their assignment 5 and use groupchat to communicate how to create the build script.
+
+### Issues:
+There were no issues in this meeting.
+
+
+
+# Meeting 22: December 3rd, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+All members convened before the final presentation to make sure everything worked properly for the application. Ammar made a final edit to fix how the AI chatbot fits on the page. He also made changes to the landing page to give a more detailed overview of what the application (CRM PRO) was capable of for business owners. Aadil completed and committed the dashboard page and profile page update. Taaseen made edits to his email integration. Nazeer helped out by fixing a profits route to the dashboard and fixing the calendar page. By the end of the meeting all members were confident in the presentation and did a mock to ensure nothing goes wrong.
+
+### Plan:
+Lab is over.
+
+### Issues:
+There were no issues in this meeting.
+
+
+
 
 
 
