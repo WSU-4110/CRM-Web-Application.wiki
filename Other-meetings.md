@@ -73,4 +73,5 @@
 
 * All team members gave their results in relation to assignment 5 which is a connected assignment
 * All team members with issues regarding their unit tests asked others for help and eventually all unit tests were completed for each member.
-..to be continuted
+* Decided on using next.js's built-in build tool as well as Github actions.
+* Nazeer spearheaded the task with help from all other members to create the build script and complete assignment 6. 
