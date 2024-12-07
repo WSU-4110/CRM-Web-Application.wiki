@@ -55,7 +55,7 @@ All team members convened on what they had been working on for Presentation 1. D
 Make sure that the presentation looks good to all members, and rehearse the slides at least once together to be better prepared.
 
 ### Issues:
-Main issues were figuring out what to put for responsibilities. Made sure that responsibilities handed out were not concrete roles as the application would require all members to work in different parts of the application.
+The main issues were figuring out what to put for responsibilities. Made sure that responsibilities handed out were not concrete roles as the application would require all members to work in different parts of the application.
 
 
 # Meeting 5: September 24th, 2024
@@ -110,7 +110,7 @@ The team reconvened and discussed the presentation that happened earlier in the 
 
 
 ### Plan:
-Planned to focus on working on assignment 3 over the weekend and completing it. Also all members planned to complete the peer review so all members would be given feedback. Also listed out all features worked on so every member had an easy time filling out the peer review.
+Planned to focus on working on assignment 3 over the weekend and completing it. Also, all members planned to complete the peer review so all members would be given feedback. Also listed out all features worked on so every member had an easy time filling out the peer review.
 
 ### Issues:
 There were only minor miscommunication issues from earlier in the sprint reported by Taaseen and Ammar.
@@ -121,7 +121,7 @@ There were only minor miscommunication issues from earlier in the sprint reporte
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
 ### Did:
-The team discussed what they had been working on over the weekend regarding the project. Ammar had began working on the google authorization feature. Taaseen had began working on the calendar feature. Nazeer was beginning to work on the inventory feature and Aadil was focused on the update profile page.
+The team discussed what they had been working on over the weekend regarding the project. Ammar had began working on the google authorization feature. Taaseen had began working on the calendar feature. Nazeer had made good progress on the inventory feature and Aadil was focused on the update profile page.
 
 ### Plan:
 Planned to meet up again later that Friday to discuss anything that comes up during the week. Other than that all members continued on their features.
@@ -130,20 +130,6 @@ Planned to meet up again later that Friday to discuss anything that comes up dur
 There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this meeting.
 
 
-# Meeting 10: October 11th, 2024
-
-## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
-
-### Did:
-The team simply discussed how the progress was going for all features. All members were making progress on their pages that was on par with what was discussed. Simply checked up if any member required assistance.
-
-### Plan:
-Planned to meet again next Friday as there is no class on the on-coming Tuesday.
-
-### Issues:
-There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this meeting.
-
-
 
 # Meeting 10: October 11th, 2024
 
@@ -153,7 +139,7 @@ There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this me
 The team simply discussed how the progress was going for all features. All members were making progress on their pages that was on par with what was discussed. Simply checked up if any member required assistance.
 
 ### Plan:
-Planned to meet again next Friday as there is no class on the on-coming Tuesday.
+Planned to meet again next Friday as there is no class on the upcoming Tuesday.
 
 ### Issues:
 There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this meeting.
@@ -165,7 +151,7 @@ There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this me
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
 ### Did:
-The team met over zoom and screenshared what their features could do at the moment. Ammar showcased Google authorization and it was nearly finished apart from some text/UI changes. Nazeer showed a base for his inventory events that he would continue working on. Aadil had the base of his update-profile form and was working on adding CSS. Taaseen had nearly finalized his Calendars page and was moving on to the Expenses page soon.
+The team met over Zoom and screenshared what their features could do at the moment. Ammar showcased Google authorization and it was nearly finished apart from some text/UI changes. Nazeer showed a base for his inventory events that he would continue working on. Aadil had the base of his update-profile form and was working on adding CSS. Taaseen had nearly finalized his Calendars page and was moving on to the Expenses page soon.
 
 ### Plan:
 The team planned to discuss if there were any mishaps on either side. All members were reminded to continuously keep pulling from the main branch by Ammar to avoid merge conflicts.
@@ -175,18 +161,95 @@ No issues, but Ammar made sure all members recognized the importance of continuo
 
 
 
-# Meeting 11: October 22nd, 2024 - IN PROGRESS
-
+# Meeting 11: October 22nd, 2024 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
 ### Did:
-The team met over zoom and screenshared what their features could do at the moment. Ammar showcased Google authorization and it was nearly finished apart from some text/UI changes. Nazeer showed a base for his inventory events that he would continue working on. Aadil had the base of his update-profile form and was working on adding CSS. Taaseen had nearly finalized his Calendars page and was moving on to the Expenses page soon.
+The team met in person on the 3rd floor of the Undergraduate Library. The group quickly reconvened over their progress. Nazeer had almost completed the events page along with the routes. Taaseen had worked on the calendar page, allowing it to add events and showing them on the calendar for the user to see. He also had created the initial frontend as well as backend logic. Ammar was continuing to work on the customers page and Aadil had finished the creation of the profile page and began to work on the API route.
 
 ### Plan:
-The team planned to discuss if there were any mishaps on either side. All members were reminded to continuously keep pulling from the main branch by Ammar to avoid merge conflicts.
+The plan was to go into the scrum meeting with Lab Instructor Aarif and see if there were any improvements or suggestions that could be utilized based on the progress the group had so far. Apart from that all members were making good progress respectively and were on schedule to be ready for presentation 3.
 
 ### Issues:
-No issues, but Ammar made sure all members recognized the importance of continuously pulling from the main branch to reduce headaches when preparing for presentation 2.
+There were no issues in this meeting.
+
+
+# Meeting 12: October 25th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met over Zoom to look over their progress once more. All members had made some progress over the past few days and were planning on trying to complete their features over the weekend. Aadil had to go through documentation to learn how to utilize API routes to connect with Firebase and Taaseen had to fix his updating feature within his expenses page. Apart from that the group was in line for being able to present.
+
+### Plan:
+Meet on Tuesday on campus to go over a mock presentation to ensure presentation 3 goes well.
+
+### Issues:
+There were no issues in this meeting apart from Aadil and Taaseen needing to properly implement their API routes for their respective pages.
+
+
+# Meeting 13: October 29th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met at the Undergraduate Library. All members went over their pages. All members had finished their respective pages. Taaseen had completed connecting the Calendar to the backend. Nazeer integrated finalized expenses and inventory pages to the application. Ammar made some slight UI edits and Aadil's profile page was finalized. All members participated in a mock presentation to be prepared.
+
+### Plan:
+Meet on Friday to discuss goals and responsibilities for Sprint 3
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 14: November 1st, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met over Zoom to discuss responsibilities going into Sprint 3. Nazeer would work on adding edit functionality to different pages along with setting up cloud storage for photos. He is also planning on adding a stripe checkout functionality. Ammar's responsibility will be to create an AI chatbot page and Taaseen will work on adding email integration directly from the website. Aadil will be focusing on creating a profits page and routing all pages to the dashboard for the user to see all basic information on one page.
+
+### Plan:
+Work on the features and ask team members for help when necessary, especially regarding the chatbot and email integration features.
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 15: November 1st, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met over Zoom to discuss responsibilities going into Sprint 3. Nazeer would work on adding edit functionality to different pages along with setting up cloud storage for photos. He is also planning on adding a stripe checkout functionality. Ammar's responsibility will be to create an AI chatbot page and Taaseen will work on adding email integration directly from the website. Aadil will be focusing on creating a profits page and routing all pages to the dashboard for the user to see all basic information on one page.
+
+### Plan:
+Work on the features and ask team members for help when necessary, especially regarding the chatbot and email integration features. Also planned to meet next Friday as there is a day off next Tuesday for election day.
+
+### Issues:
+There were no issues in this meeting.
+
+
+# Meeting 16: November 8th, 2024 
+
+## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
+
+### Did:
+The team met over Zoom to discuss responsibilities going into Sprint 3. Nazeer would work on adding edit functionality to different pages along with setting up cloud storage for photos. He is also planning on adding a stripe checkout functionality. Ammar's responsibility will be to create an AI chatbot page and Taaseen will work on adding email integration directly from the website. Aadil will be focusing on creating a profits page and routing all pages to the dashboard for the user to see all basic information on one page.
+
+### Plan:
+Work on the features and ask team members for help when necessary, especially regarding the chatbot and email integration features. Also planned to meet next Friday as there is a day off next Tuesday for election day.
+
+### Issues:
+There were no issues in this meeting.
+
+
+
+
+
+
+
+
 
 
