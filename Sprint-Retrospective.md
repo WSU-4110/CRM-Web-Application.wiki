@@ -1,7 +1,11 @@
 # Sprint 1
 
-At the end of sprint 1, the project has a solid base and structure. The sidebar, landing page, 
+At the end of sprint 1, the project has a solid base and structure. The landing page, the initial login feature, the sidebar, as well as the setup of all pages, including Analytics, were fully setup. The group was able to accomplish all its initial goals for sprint 1. Also the presentation went very well with no criticism from the instructor. Group was content with its progress but also prepared for sprint 2 as the majority of the work will be completed in the next sprint.
 
 # Sprint 2
 
+At the end of sprint 2, the group was relatively happy with all the features that had been added. We had created a dashboard, login, expenses, calendar, customers, profile and inventory pages up to this point. All members had completed the goals they set out for themselves at the beginning. Only slight criticism of this sprint was one of the features not working in the presentation. Afterwards, the group reinforced not to make last-minute changes for improvements because this can have an impact on the presentation and make the product look worse than it is. Apart from that, majority of the project is done, and now minimal features and edits need to be added. However, these features are more out of the box than previous features such as the AI assistant and the email notifications. This sprint is expected not to have a lot of progress very early as members will primarily be going through documentation and doing research.
+
 # Sprint 3
+
+At the end of sprint 3, the group project was a success. At the end, we had made edits to a much cleaner-looking landing page, a dashboard page that routes all the information across the application, an AI assistant feature, an updated profile page, a payment system, cloud storage for images, and finally email integration directly from the website. All members completed their goals completely. Only problem in this sprint was some features were affected during Assignment 5 as we were required to change up the pages to incorporate unit-testing. Also some merge-request issues with certain files made the process difficult. However at the end, every single feature required for the project was completed and we had a great presentation with no criticism from the instructor. 
