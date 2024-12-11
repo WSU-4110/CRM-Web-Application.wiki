@@ -1,4 +1,4 @@
-# Meeting 1: September 6th, 2024
+# Meeting 1: September 6th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -13,7 +13,7 @@ Together, lock down on key features required in the application and begin making
 Main issues are finding what times work best for all members to meet, along with responsibilities based on experience.
 
 
-# Meeting 2: September 10th, 2024
+# Meeting 2: September 10th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -28,7 +28,7 @@ Make sure that the presentation looks good to all members, and rehearse the slid
 Main issues were figuring out what to put for responsibilities. Made sure that responsibilities handed out were not concrete roles as the application would require all members to work in different parts of the application.
 
 
-# Meeting 3: September 13th, 2024
+# Meeting 3: September 13th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -43,7 +43,7 @@ Finalize the list of prioritized functional requirements and ensure that each te
 The main issue was aligning on responsibilities for each requirement, as some areas would require all team members to collaborate across different aspects of the application. The team ensured flexibility in roles to allow everyone to contribute to various parts as needed.
 
 
-# Meeting 4: September 20th, 2024
+# Meeting 4: September 20th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -58,7 +58,7 @@ Make sure that the presentation looks good to all members, and rehearse the slid
 The main issues were figuring out what to put for responsibilities. Made sure that responsibilities handed out were not concrete roles as the application would require all members to work in different parts of the application.
 
 
-# Meeting 5: September 24th, 2024
+# Meeting 5: September 24th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -72,7 +72,7 @@ Made sure to continue working on current features and confirmed meeting the comi
 There were no issues in this meeting.
 
 
-# Meeting 6: September 27th, 2024
+# Meeting 6: September 27th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -87,7 +87,7 @@ The primary challenge was figuring out the proper order to present. This was to 
 
 
 
-# Meeting 7: October 1st, 2024
+# Meeting 7: October 1st, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -101,7 +101,7 @@ Planned for possible questions that could be asked in the presentation. Also con
 There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this meeting.
 
 
-# Meeting 8: October 4th, 2024
+# Meeting 8: October 4th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -116,7 +116,7 @@ Planned to focus on working on assignment 3 over the weekend and completing it. 
 There were only minor miscommunication issues from earlier in the sprint reported by Taaseen and Ammar.
 
 
-# Meeting 9: October 8th, 2024
+# Meeting 9: October 8th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -131,7 +131,7 @@ There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this me
 
 
 
-# Meeting 10: October 11th, 2024
+# Meeting 10: October 11th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -146,7 +146,7 @@ There were no issues reported by Taaseen, Aadil, Nazeer, or Ammar during this me
 
 
 
-# Meeting 11: October 18th, 2024
+# Meeting 11: October 18th, 2024 - 30 Minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -161,7 +161,7 @@ No issues, but Ammar made sure all members recognized the importance of continuo
 
 
 
-# Meeting 12: October 22nd, 2024 
+# Meeting 12: October 22nd, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -175,7 +175,7 @@ The plan was to go into the scrum meeting with Lab Instructor Aarif and see if t
 There were no issues in this meeting.
 
 
-# Meeting 13: October 25th, 2024 
+# Meeting 13: October 25th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -189,7 +189,7 @@ Meet on Tuesday on campus to go over a mock presentation to ensure presentation 
 There were no issues in this meeting apart from Aadil and Taaseen needing to properly implement their API routes for their respective pages.
 
 
-# Meeting 14: October 29th, 2024 
+# Meeting 14: October 29th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -203,7 +203,7 @@ Meet on Friday to discuss goals and responsibilities for Sprint 3
 There were no issues in this meeting.
 
 
-# Meeting 15: November 1st, 2024 
+# Meeting 15: November 1st, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -217,7 +217,7 @@ Work on the features and ask team members for help when necessary, especially re
 There were no issues in this meeting.
 
 
-# Meeting 16: November 1st, 2024 
+# Meeting 16: November 1st, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -231,7 +231,7 @@ Work on the features and ask team members for help when necessary, especially re
 There were no issues in this meeting.
 
 
-# Meeting 17: November 8th, 2024 
+# Meeting 17: November 8th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -245,7 +245,7 @@ Work on the features and even if they were not complete, have something substant
 There were no issues in this meeting.
 
 
-# Meeting 18: November 12th, 2024 
+# Meeting 18: November 12th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -259,7 +259,7 @@ Meet
 There were no issues in this meeting.
 
 
-# Meeting 19: November 15th, 2024 
+# Meeting 19: November 15th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -273,7 +273,7 @@ Continue to work on respective and be ready to do the 3rd sprint presentation.
 There were no issues in this meeting.
 
 
-# Meeting 20: November 19th, 2024 
+# Meeting 20: November 19th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -287,7 +287,7 @@ Based off of the presentation for Sprint 3, build off to finish minor tweaks acr
 There were no issues in this meeting.
 
 
-# Meeting 21: November 22nd, 2024 
+# Meeting 21: November 22nd, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -302,7 +302,7 @@ There were no issues in this meeting.
 
 
 
-# Meeting 22: November 26th, 2024 
+# Meeting 22: November 26th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -317,7 +317,7 @@ There were no issues in this meeting.
 
 
 
-# Meeting 23: November 30th, 2024 
+# Meeting 23: November 30th, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -332,7 +332,7 @@ There were no issues in this meeting.
 
 
 
-# Meeting 24: December 3rd, 2024 
+# Meeting 24: December 3rd, 2024 - 30 Minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
