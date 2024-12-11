@@ -1,4 +1,4 @@
-# Assignment 2 discussion: September 13th, 2024
+# Assignment 2 discussion: September 13th, 2024 - 45 minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -8,7 +8,7 @@
 * Assigned Nazeer to handle entering the requirements and submitting the group document on Canvas.
 
 
-# Sprint 1 review preparation: September 13th, 2024
+# Sprint 1 review preparation: September 13th, 2024 - 45 minutes
 
 ## Group Goals:
 * Develop and implement the sidebar for the application.
@@ -25,7 +25,7 @@
 * Taaseen: Design and implement the sidebar, while also setting up and linking all necessary pages.
 
 
-# Sprint 2 review preparation: September 24th 2024
+# Sprint 2 review preparation: September 24th 2024 - 45 minutes
 ## Group Goals:
 * Finish the Calendar page with all its functionality.
 * Complete the Events Planning page to help with scheduling and organization.
@@ -40,7 +40,7 @@
 * Nazeer: Take on the Customers and Inventory pages to ensure they’re functional and well-integrated.
 * Taaseen: Handle the Calendar and Expenses pages, making sure they work smoothly and fit well with the rest of the app.
 
-# Assignment 3 discussion: September 28th, 2024
+# Assignment 3 discussion: September 28th, 2024 - 45 minutes
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
@@ -51,7 +51,7 @@
 * Aadil worked on creating the use-case diagram through a poster website based on the team's outline for the use-case.
 
 
-# Sprint 3 review preparation: November 2nd 2024
+# Sprint 3 review preparation: November 2nd 2024 - 45 minutes
 ## Group Goals:
 *Finish up the remaining features in the products and knock off the issues.
 *Integrating emailing feature which will allow business owners to communicate with customers.
@@ -67,7 +67,7 @@
 * Taaseen: Focus on the emailing integration feature
 
 
-# Assignment 6 discussion: November 30th, 2024
+# Assignment 6 discussion: November 30th, 2024 - 45 minutes 
 
 ## Attendees: Taaseen Khan, Aadil Ibraheem, Nazeer Abuchar, Ammar Ahmed
 
