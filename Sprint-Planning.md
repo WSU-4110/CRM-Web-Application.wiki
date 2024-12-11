@@ -1,4 +1,4 @@
-# Sprint 1
+# Sprint 1 - 30 Minutes 
 
 ## Goals:
 * Sidebar
@@ -14,7 +14,7 @@
 * Nazeer: Application deployment and pages
 * Taaseen: Sidebar and pages
 
-# Sprint 2
+# Sprint 2 - 30 Minutes
 ## Goals:
 * Complete Calendar Page
 * Complete Events Planning Page
@@ -29,7 +29,7 @@
 * Nazeer: Customers and Inventory Page
 * Taaseen: Calendar and Expenses Page
 
-# Sprint 3
+# Sprint 3 - 30 Minutes
 ## Goals:
 * Complete email integration
 * Complete profits per item page
